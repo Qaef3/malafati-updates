@@ -1,33 +1,28 @@
 {
   "packageName": "org.qal.malafati",
-  "versionCode": 8,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-1.6.apk",
-  "sha256": "209a49a7886b339083bb5e2742503afa0628b07aca33917d44f08b8bf6cd3e29",
+  "versionCode": 9,
+  "versionName": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-1.7.apk",
+  "sha256": "f72e72a33d2ba2077a2c9c9b9ffa09ca4d389a617e7993f1ae4462b7006788e4",
   "features": [
     {
-      "title": "دمج PDF",
-      "body": "رتّب الملفات بالترتيب اللي بدك ياه واجمعها بنسخة PDF واحدة.",
-      "icon": "merge"
-    },
-    {
-      "title": "تقسيم PDF",
-      "body": "استخرج صفحات مثل ١–٣، ٥ واحفظها في ملف لحالها.",
+      "title": "MalafatiWord",
+      "body": "اكتب ونسّق المستند واحفظ نسخة DOCX.",
       "icon": "extract"
     },
     {
-      "title": "تدوير PDF",
-      "body": "دوّر كل الصفحات أو الصفحات اللي بتحددها بدون تعديل الأصل.",
-      "icon": "rotate"
-    },
-    {
-      "title": "بوابات الجامعات",
-      "body": "افتح موقع الجامعة من عارض ويب داخل ملفاتي.",
+      "title": "MalafatiPoint",
+      "body": "أنشئ عرض شرائح بقوالب ملفاتي واحفظ نسخة PPTX.",
       "icon": "portal"
     },
     {
-      "title": "جرس ذكي وقائمة جانبية",
-      "body": "الجرس يظهر عند توفر تحديث، والشريط الجانبي يظهر ويختفي بزر القائمة.",
+      "title": "MalafatiExcel",
+      "body": "عدّل الخلايا واستخدم الصيغ الأساسية واحفظ نسخة XLSX.",
+      "icon": "merge"
+    },
+    {
+      "title": "MlaftiAI",
+      "body": "مساعد لإنشاء المسودات بعد ربط خدمة AI خاصة.",
       "icon": "update"
     }
   ]
