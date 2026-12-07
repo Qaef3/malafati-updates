@@ -1,23 +1,28 @@
 {
   "packageName": "org.qal.malafati",
-  "versionCode": 10,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-1.8.apk",
-  "sha256": "ea7ce45df6fc79b8da64cc19002e0647db08a56d6764deb9cc5445d5ba135681",
+  "versionCode": 11,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-1.9.apk",
+  "sha256": "4fb4c2df799e15e5b15c25b096b2b99d3c37bb9fb2bf1660007fde06be0848ce",
   "features": [
     {
-      "title": "MlaftiAI من الشاشة الرئيسية",
-      "body": "اكتب طلبك عند أيقونة الروبوت وافتح المستند أو الشرائح أو الجدول المناسب مباشرة.",
-      "icon": "portal"
+      "title": "الاسم الجديد MALFATI",
+      "body": "اسم موحّد للتطبيق والمحرّرات والمساعد، بنفس ملفاتك وإعداداتك.",
+      "icon": "update"
     },
     {
-      "title": "هوية وأيقونات جديدة",
-      "body": "أيقونة ملفاتي وشعارات المحرّرات وأدوات PDF بشكل جديد.",
+      "title": "تطبيقاتي",
+      "body": "شاشة خاصة بأيقونات كبيرة للمستندات والعروض والجداول والمساعد.",
       "icon": "image"
     },
     {
-      "title": "تحديثات بالخلفية",
-      "body": "بعد التفعيل، نسخة موقّعة بتنزل مع إشعار جاهز للتثبيت؛ أندرويد بيطلب موافقتك.",
+      "title": "واجهات مستقلة",
+      "body": "كل أداة تفتح بملء الشاشة وبشعارها وأوامرها، بدل قائمة الاستوديو القديمة.",
+      "icon": "portal"
+    },
+    {
+      "title": "روبوت عائم وجرس التنبيهات",
+      "body": "الروبوت يظل معك أثناء التمرير؛ الجرس يحتفظ بالتنبيهات ويعدّ غير المقروءة.",
       "icon": "update"
     }
   ]
