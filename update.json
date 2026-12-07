@@ -1,28 +1,23 @@
 {
   "packageName": "org.qal.malafati",
-  "versionCode": 9,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-1.7.apk",
-  "sha256": "f72e72a33d2ba2077a2c9c9b9ffa09ca4d389a617e7993f1ae4462b7006788e4",
+  "versionCode": 10,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-1.8.apk",
+  "sha256": "ea7ce45df6fc79b8da64cc19002e0647db08a56d6764deb9cc5445d5ba135681",
   "features": [
     {
-      "title": "MalafatiWord",
-      "body": "اكتب ونسّق المستند واحفظ نسخة DOCX.",
-      "icon": "extract"
-    },
-    {
-      "title": "MalafatiPoint",
-      "body": "أنشئ عرض شرائح بقوالب ملفاتي واحفظ نسخة PPTX.",
+      "title": "MlaftiAI من الشاشة الرئيسية",
+      "body": "اكتب طلبك عند أيقونة الروبوت وافتح المستند أو الشرائح أو الجدول المناسب مباشرة.",
       "icon": "portal"
     },
     {
-      "title": "MalafatiExcel",
-      "body": "عدّل الخلايا واستخدم الصيغ الأساسية واحفظ نسخة XLSX.",
-      "icon": "merge"
+      "title": "هوية وأيقونات جديدة",
+      "body": "أيقونة ملفاتي وشعارات المحرّرات وأدوات PDF بشكل جديد.",
+      "icon": "image"
     },
     {
-      "title": "MlaftiAI",
-      "body": "مساعد لإنشاء المسودات بعد ربط خدمة AI خاصة.",
+      "title": "تحديثات بالخلفية",
+      "body": "بعد التفعيل، نسخة موقّعة بتنزل مع إشعار جاهز للتثبيت؛ أندرويد بيطلب موافقتك.",
       "icon": "update"
     }
   ]
