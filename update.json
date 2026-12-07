@@ -1,29 +1,29 @@
 {
   "packageName": "org.qal.malafati",
-  "versionCode": 11,
-  "versionName": "1.9",
-  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-1.9.apk",
-  "sha256": "4fb4c2df799e15e5b15c25b096b2b99d3c37bb9fb2bf1660007fde06be0848ce",
+  "versionCode": 12,
+  "versionName": "2.0",
+  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-2.0.apk",
+  "sha256": "a6b39ee418245849a325b01d33076c7ec4d29d740832a81b71b40deaa0748aec",
   "features": [
     {
-      "title": "الاسم الجديد MALFATI",
-      "body": "اسم موحّد للتطبيق والمحرّرات والمساعد، بنفس ملفاتك وإعداداتك.",
-      "icon": "update"
-    },
-    {
-      "title": "تطبيقاتي",
-      "body": "شاشة خاصة بأيقونات كبيرة للمستندات والعروض والجداول والمساعد.",
-      "icon": "image"
-    },
-    {
-      "title": "واجهات مستقلة",
-      "body": "كل أداة تفتح بملء الشاشة وبشعارها وأوامرها، بدل قائمة الاستوديو القديمة.",
+      "title": "واجهة MALFATI Point",
+      "body": "تبويبا ملف والشريط الرئيسي، ومصغّرات شرائح بجانب مساحة العمل.",
       "icon": "portal"
     },
     {
-      "title": "روبوت عائم وجرس التنبيهات",
-      "body": "الروبوت يظل معك أثناء التمرير؛ الجرس يحتفظ بالتنبيهات ويعدّ غير المقروءة.",
-      "icon": "update"
+      "title": "الشرائح والقوالب",
+      "body": "أنشئ شريحة جديدة أو فارغة، واختار قالب لعرضك.",
+      "icon": "image"
+    },
+    {
+      "title": "تنسيق النص",
+      "body": "خط وحجم وعريض ومائل وتسطير، مع معاينة على الشريحة.",
+      "icon": "extract"
+    },
+    {
+      "title": "طباعة الشرائح",
+      "body": "اختار الكل أو الحالية أو نطاق مخصص، وراجع المعاينة قبل الطباعة.",
+      "icon": "print"
     }
   ]
 }
