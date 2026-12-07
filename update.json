@@ -1,7 +1,34 @@
 {
   "packageName": "org.qal.malafati",
-  "versionCode": 6,
-  "versionName": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-1.4.apk",
-  "sha256": "1a045760ec902af332254148b68885a0550f4c2621e01df32507d6daa38fa3bd"
+  "versionCode": 8,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/Qaef3/malafati-updates/main/Malafati-1.6.apk",
+  "sha256": "209a49a7886b339083bb5e2742503afa0628b07aca33917d44f08b8bf6cd3e29",
+  "features": [
+    {
+      "title": "دمج PDF",
+      "body": "رتّب الملفات بالترتيب اللي بدك ياه واجمعها بنسخة PDF واحدة.",
+      "icon": "merge"
+    },
+    {
+      "title": "تقسيم PDF",
+      "body": "استخرج صفحات مثل ١–٣، ٥ واحفظها في ملف لحالها.",
+      "icon": "extract"
+    },
+    {
+      "title": "تدوير PDF",
+      "body": "دوّر كل الصفحات أو الصفحات اللي بتحددها بدون تعديل الأصل.",
+      "icon": "rotate"
+    },
+    {
+      "title": "بوابات الجامعات",
+      "body": "افتح موقع الجامعة من عارض ويب داخل ملفاتي.",
+      "icon": "portal"
+    },
+    {
+      "title": "جرس ذكي وقائمة جانبية",
+      "body": "الجرس يظهر عند توفر تحديث، والشريط الجانبي يظهر ويختفي بزر القائمة.",
+      "icon": "update"
+    }
+  ]
 }
